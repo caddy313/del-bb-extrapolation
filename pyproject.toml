@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "del-bb-extrapolation"
+version = "0.1.0"
+description = "Two-stage intra-pool A/B building-block matching and post-screening DEL hit extrapolation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "rdkit>=2024.3.1",
+    "numpy>=1.24.0",
+    "pandas>=2.0.0",
+    "scipy>=1.10.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

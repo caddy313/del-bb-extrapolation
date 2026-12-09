@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+*.sdf
+*.csv.gz
+*.npz
+*.cube
+*.tmp
+outputs/
+logs/
+.DS_Store
+Thumbs.db
